@@ -1,0 +1,6 @@
+name: DPMoE
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+prefix: /home3/haichao/miniconda3/envs/DPMoE
